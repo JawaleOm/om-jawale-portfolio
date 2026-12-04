@@ -2,6 +2,8 @@
 
 A static personal portfolio website for Om Jawale showcasing AI/ML, data analytics, and full-stack engineering projects, internships, and verified certificates.
 
+**Live Site**: [jawaleom.github.io/om-jawale-portfolio](https://jawaleom.github.io/om-jawale-portfolio/)
+
 ## Tech Stack
 
 - **HTML5** (semantic landmarks, native `<dialog>` modals, JSON-LD `Person` schema)
