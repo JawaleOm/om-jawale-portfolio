@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.env
+.env.*
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.vercel/
+.netlify/
+tmp/
+.antigravity/
+source-assets/

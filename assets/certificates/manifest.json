@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "sandbox-hackathon-2026",
+    "preview": "assets/certificates/preview/sandbox-hackathon-2026.webp",
+    "thumb": "assets/certificates/thumb/sandbox-hackathon-2026.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1131,
+    "thumbWidth": 600,
+    "thumbHeight": 424
+  },
+  {
+    "slug": "codec-internship",
+    "preview": "assets/certificates/preview/codec-internship.webp",
+    "thumb": "assets/certificates/thumb/codec-internship.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1000,
+    "thumbWidth": 600,
+    "thumbHeight": 375
+  },
+  {
+    "slug": "codec-training",
+    "preview": "assets/certificates/preview/codec-training.webp",
+    "thumb": "assets/certificates/thumb/codec-training.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1131,
+    "thumbWidth": 600,
+    "thumbHeight": 424
+  },
+  {
+    "slug": "itrnity-internship",
+    "preview": "assets/certificates/preview/itrnity-internship.webp",
+    "thumb": "assets/certificates/thumb/itrnity-internship.webp",
+    "previewWidth": 1131,
+    "previewHeight": 1600,
+    "thumbWidth": 424,
+    "thumbHeight": 600
+  },
+  {
+    "slug": "itrnity-course",
+    "preview": "assets/certificates/preview/itrnity-course.webp",
+    "thumb": "assets/certificates/thumb/itrnity-course.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1131,
+    "thumbWidth": 600,
+    "thumbHeight": 424
+  },
+  {
+    "slug": "power-bi-secure-data-access",
+    "preview": "assets/certificates/preview/power-bi-secure-data-access.webp",
+    "thumb": "assets/certificates/thumb/power-bi-secure-data-access.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1236,
+    "thumbWidth": 600,
+    "thumbHeight": 464
+  },
+  {
+    "slug": "vbyld-2026-participation",
+    "preview": "assets/certificates/preview/vbyld-2026-participation.webp",
+    "thumb": "assets/certificates/thumb/vbyld-2026-participation.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1349,
+    "thumbWidth": 600,
+    "thumbHeight": 506
+  }
+]

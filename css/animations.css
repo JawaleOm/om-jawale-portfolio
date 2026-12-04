@@ -1,0 +1,71 @@
+/* Logo stroke-draw animation (once on first load) */
+.brand-svg .logo-stroke {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 0;
+}
+
+.brand-svg.is-drawing .logo-stroke {
+  stroke-dashoffset: 220;
+  animation: oj-draw 900ms var(--ease-out) forwards;
+}
+
+.brand-svg.is-pulsing {
+  animation: oj-pulse 420ms var(--ease-out);
+}
+
+@keyframes oj-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes oj-pulse {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.12); filter: drop-shadow(0 0 14px rgba(200, 255, 0, 0.7)); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 550ms var(--ease-out),
+    transform 550ms var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-svg.is-drawing .logo-stroke,
+  .brand-svg.is-pulsing {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .skeleton-block {
+    animation: none;
+  }
+
+  .card,
+  .btn,
+  .hero-photo-card,
+  .lightbox-img {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omjawale.example.com/sitemap.xml
